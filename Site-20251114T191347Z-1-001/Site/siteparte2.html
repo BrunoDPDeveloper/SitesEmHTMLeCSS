@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/Js/siteparte2.js" defer></script>
+    <link rel="stylesheet" href="siteparte2.css">
+</head>
+<body>
+      <nav class="menu">
+        <!-- O ul funciona para espaçar os li, ou seja (Dicas de jogos e Outros jogos) -->
+        <ul>
+        <li class="menu-toggle opcoes">
+        Dicas de Jogos <span class="seta">▼</span>
+        <ul class="submenu">
+            <li><a href="skyrim.html">Skyrim</a></li>
+            <li><a href="eldenring.html">Elden Ring</a></li>
+        </ul>
+        </li>
+        
+
+           <li class="menu-toggle menu2">
+        Outros Jogos <span class="seta">▼</span>
+        <ul class="submenu">
+            <li><a href="witcher.html">The Witcher 3</a></li>
+      <li><a href="cyberpunk.html">Cyberpunk 2077</a></li>
+      
+        </ul>
+        </li>
+        </ul>
+      </nav>
+      <video src="Imgs/videoplayback.mp4" controls width="640" height="360"></video>
+      
+
+      <!-- Script com a troca da seta -->
+<script>
+  document.querySelectorAll('.menu-toggle').forEach(item =>
+  {
+    item.addEventListener('click', () => {
+      item.classList.toggle('active');
+
+      const seta = item.querySelector('.seta');
+      if(item.classList.contains('active'))
+    {
+      seta.textContent = '▲';
+      }
+      else{
+        seta.textContent = '▼';
+      }
+    
+
+    });
+  });
+</script>
+
+</body>
+</html>

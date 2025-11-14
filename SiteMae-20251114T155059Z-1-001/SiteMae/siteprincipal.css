@@ -1,0 +1,333 @@
+.topo {
+  padding: 10px 20px;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img
+{
+    height: 100px;
+}
+.menu
+{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    background-color: white;
+    padding: 10px;
+    color: black;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    gap: 25px;
+}
+.menu > ul
+{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  /* Estilo dos itens de menu (li): espaço entre eles e posicionamento relativo para o submenu */
+}
+.menu a {
+  position: relative;
+  display: inline-block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.menu a::after {
+  content: '';
+  position: absolute;
+  left: 15px;
+  bottom: 5px;
+  height: 2px;
+  width: 0;
+  background-color: #b99153; /* cor dourada */
+  transition: width 0.3s ease;
+}
+.menu a:hover::after {
+  width: calc(100% - 30px);
+}
+.botao-whatsapp {
+  background-color: #c49b5c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+body {
+  margin: 0;
+  padding-top: 130px; /* compensa o header fixo */
+}
+/* Sobre mim */
+.sobre1 {
+  background-color: #f3d28f; /* amarelo suave */
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+}
+.conteudo1 {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.texto1 {
+  flex: 1;
+  color: #333;
+}
+.texto1 h2 {
+  font-size: 2.5rem;
+  color: #3b2e1d;
+  margin-bottom: 20px;
+}
+
+.texto1 p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+.imgeu img {
+  max-width: 300px;
+  border: 5px solid #c49e57;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+/* Serviços */
+.sobre2 {
+  background-color: white; /* amarelo suave */
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+}
+.img1container
+{
+    text-align: center;;
+}
+.servico1
+{
+  width: 200px;
+  display: block;
+  margin: 0 auto;     
+}
+.conteudo2 {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.texto2 {
+  flex: 1;
+  color: #333;
+}
+.texto2 h2 {
+  font-size: 2.5rem;
+  color: #3b2e1d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.texto2 h4 {
+  font-size: 2rem;
+  color: #3b2e1d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.texto2 p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+/* Clínica */
+.sobre3 {
+  background-color: white; /* amarelo suave */
+  padding: 40px 20px;
+  font-family: 'Georgia', serif;
+}
+.conteudo3 {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.texto3 {
+  flex: 1;
+  color: #333;
+}
+.texto3 h2 {
+  font-size: 2.5rem;
+  color: #3b2e1d;
+  margin-bottom: 20px;
+}
+
+.texto3 p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+/* Depoimentos */
+.testimonials-carousel {
+  background-color: #fdf5e6;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.slides-wrapper {
+  overflow: hidden;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.testimonial {
+  width: 33.33%;
+  padding: 20px;
+  box-sizing: border-box;
+  color: #5a4332;
+  text-align: justify;
+}
+
+.carousel-indicators {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 30px;
+  height: 4px;
+  background-color: #ccc;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #a88036;
+  width: 40px;
+}
+/* Perguntas Frequentes */
+.textoperguntas h2 {
+  font-size: 2.5rem;
+  color: #3b2e1d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.faq {
+  max-width: 700px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.pergunta {
+  background: #fdf1d6;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-size: 18px;
+  padding: 15px;
+  cursor: pointer;
+  position: relative;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.seta {
+  transition: transform 0.3s ease;
+}
+.pergunta.ativa .seta {
+  transform: rotate(180deg); /* Gira a seta ao abrir */
+}
+
+.pergunta:hover {
+  background-color: #f6e8a4;
+}
+
+.resposta {
+  display: none;
+  padding: 15px;
+  background: #f9f9f9;
+  border-top: 1px solid #ddd;
+}
+
+.resposta p {
+  margin: 15px 0;
+  color: #666;
+}
+/* Rodapé */
+.rodape {
+  background-color: #f1f1f1;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  border-top: 2px solid #d4af37;
+}
+
+.rodape .links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 15px;
+}
+
+.rodape a {
+  color: #d4af37;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+}
+
+.redes-sociais {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.item span {
+  font-weight: bold;
+  color: #d4af37; /* Dourado */
+  margin-bottom: 5px;
+}
+
+.item img {
+  width: 35px;
+  height: 35px;
+  transition: transform 0.3s;
+}
+
+.item img:hover {
+  transform: scale(1.2);
+}
